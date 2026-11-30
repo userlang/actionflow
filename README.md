@@ -149,7 +149,7 @@ ActionFlow 把这件事拆成三层，每层各自解决一个明确的问题：
   - [Step 10 · 验证模型](#step-10--验证模型)
   - [Step 11 · 推理和导出](#step-11--推理和导出)
 - [四种模型架构](#四种模型架构)
-- [想读代码？](#想读代码)
+- [八种算法](#落实代码)
 - [项目结构](#项目结构)
 - [设计要点](#设计要点)
 - [相关技术](#相关技术)
@@ -1005,12 +1005,11 @@ net = swin3d_t(weights="DEFAULT")   # 换成任意预训练视频 backbone
 
 ---
 
-## 想读代码？
+## 八种算法
 
 本项目一共 **8 大算法**，分散在 9 个文件里。
-想知道**每个算法在哪个类、哪一行、怎么验证它是对的**，以及**按什么顺序读最省力**：
 
-📖 **[`docs/learning-guide.html`](docs/learning-guide.html)** —— 学习指南
+📖 **[`docs/learning-guide.html`](docs/learning-guide.html)** —— 实现详情
 
 | 算法 | 实现位置 |
 |---|---|
@@ -1024,8 +1023,6 @@ net = swin3d_t(weights="DEFAULT")   # 换成任意预训练视频 backbone
 | 7 · **Hysteresis 双阈值** | `postprocess/decode.py` → `hysteresis_threshold` |
 | 8 · 最小持续时长约束 | `postprocess/decode.py` → `decode_segments` |
 
-学习指南里还包含：四天学习路线、每个算法的验证命令、
-以及「改哪个参数能看到什么变化」的调参对照表。
 
 ---
 
