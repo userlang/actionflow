@@ -1228,8 +1228,8 @@ Hysteresis 双阈值 → 治「段被切断」（迟滞回环，同 Canny 边缘
 | [Video Swin](https://arxiv.org/abs/2203.06975) | 2022 | 视频路首选 backbone —— `fusion` 架构的接入点 |
 | [ASFormer](https://arxiv.org/abs/2111.01524) | 2021 | TAL SOTA —— 边界回归的完整方案参考 |
 
-> **想读代码？**
-> 每个算法分别在哪个类、哪一行、怎么验证它是对的 ——
+> **八种算法**
+> 算法详情 ——
 > 见 [`docs/learning-guide.html`](docs/learning-guide.html)（8 大算法 + 四天学习路线）。
 >
 > 完整算法对比与选型分析见 [`docs/technical-plan.html`](docs/technical-plan.html)。
