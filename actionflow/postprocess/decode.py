@@ -19,7 +19,6 @@ Transformer 分类头对每一帧**各自**输出类别概率，但它不知道
   ② 最小持续时长约束  → 治「孤立假阳性」
   ③ Viterbi 动态规划   → 治「局部最优」（全局一致性）
 
-这三者叠加，输出才干净。详见 docs/technical-plan.html 第 15 节。
 """
 
 from __future__ import annotations
