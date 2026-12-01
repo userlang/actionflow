@@ -90,8 +90,6 @@ def normalize_keypoints(kp):
    这样 CI 里不会因为 pytest 插件问题挂掉。
 
 2. **更新文档**
-   - 算法相关 → `docs/learning-guide.html`（在哪个类、怎么验证）
-   - 架构相关 → `docs/technical-plan.html`（为什么这么设计）
    - 用法相关 → `README.md`
 
 3. **更新 CHANGELOG** —— 在 `[Unreleased]` 下加一条。

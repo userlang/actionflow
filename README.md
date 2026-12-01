@@ -102,8 +102,7 @@ ActionFlow 把这件事拆成三层，每层各自解决一个明确的问题：
 | 融合 | **Cross-Attention** | 骨架看到几何，看不到语义 | [Vaswani et al., ICLR 2018](https://arxiv.org/abs/1803.06155) |
 | 部署 | **ONNX Runtime** | 端侧推理引擎 | [Microsoft, MIT](https://onnxruntime.ai/) |
 
-> **完整算法对比、选型依据、以及「为什么不用 ST-GCN / 视频大模型」的讨论**
-> 见 [`docs/technical-plan.html`](docs/technical-plan.html)。
+
 
 ### 工程指标
 
@@ -1009,7 +1008,6 @@ net = swin3d_t(weights="DEFAULT")   # 换成任意预训练视频 backbone
 
 本项目一共 **8 大算法**，分散在 9 个文件里。
 
-📖 **[`docs/learning-guide.html`](docs/learning-guide.html)** —— 实现详情
 
 | 算法 | 实现位置 |
 |---|---|
@@ -1083,10 +1081,6 @@ actionflow/
 ├── examples/
 │   ├── quickstart.py            #   各层 API 用法示例
 │   └── architectures.py         #   ★四种架构演示（流式/边界/融合）
-├── docs/
-│   ├── README.md                #   文档索引
-│   ├── learning-guide.html      #   ★学习指南（8 大算法在哪个类、怎么验证）
-│   └── technical-plan.html      #   完整技术方案（18 节）
 ├── .github/
 │   ├── workflows/ci.yml         #   lint + 测试 + 端到端自检
 │   ├── workflows/release.yml    #   打包发版
@@ -1224,12 +1218,6 @@ Hysteresis 双阈值 → 治「段被切断」（迟滞回环，同 Canny 边缘
 | [TimeSformer](https://arxiv.org/abs/2107.00609) | 2021 | Transformer 进动作识别的代表作 —— 理解为什么本项目走骨架路 |
 | [Video Swin](https://arxiv.org/abs/2203.06975) | 2022 | 视频路首选 backbone —— `fusion` 架构的接入点 |
 | [ASFormer](https://arxiv.org/abs/2111.01524) | 2021 | TAL SOTA —— 边界回归的完整方案参考 |
-
-> **八种算法**
-> 算法详情 ——
-> 见 [`docs/learning-guide.html`](docs/learning-guide.html)（8 大算法 + 四天学习路线）。
->
-> 完整算法对比与选型分析见 [`docs/technical-plan.html`](docs/technical-plan.html)。
 
 ---
 

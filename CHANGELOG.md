@@ -12,9 +12,6 @@
   - 输出 Precision / Recall / F1 / 类别准确率 / 平均 IoU / 边界误差
   - 段匹配用贪心最大 IoU，一个真值段不会被重复占用
   - `--oracle` 模式可验证匹配规则本身
-- **学习指南**（`docs/learning-guide.html`）
-  - 8 大算法分别对应到具体类与行号
-  - 四天学习路线、每个算法的验证命令、调参对照表
 - **CI**：GitHub Actions 上跑 lint + 124 个测试 + 端到端 smoke test
 - Issue 模板：Bug 报告 / 功能建议
 
@@ -31,7 +28,6 @@
   - 脚本目录不是项目根目录，`import actionflow` 失败；现在自动把根目录插进 `sys.path`
 - **`add_rest_class.py` 不幂等**
   - 重复运行会重复补「静止」段；现在检测到已含静止段就跳过
-- `docs/README.md` 里指向不存在的 `architecture.md` 的死链
 
 ### 变更
 
